@@ -42,6 +42,8 @@
   <!-- Custom CSS -->
   {% if page.layout == 'home' or page.layout == 'case-study' or page.layout == 'project-detail' or page.layout == 'portfolio-archive' or page.layout == 'journal' or page.layout == 'journal-post' %}
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/ocean.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/ocean.js' | relative_url }}"></script>
   {% else %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% endif %}
