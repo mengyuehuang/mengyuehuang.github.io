@@ -1,6 +1,22 @@
 [
   
     {
+      "title"    : "Luna’s Steam Replay 2026",
+      "category" : "",
+      "tags"     : "Gaming, Steam, Year in Review",
+      "url"      : "/blog/steam-replay-2026",
+      "date"     : "2026-12-22 00:00:00 -0500"
+    } ,
+  
+    {
+      "title"    : "Luna’s 2026 Spotify Favorites",
+      "category" : "",
+      "tags"     : "Music, Spotify, Year in Review",
+      "url"      : "/blog/spotify-favorites-2026",
+      "date"     : "2026-12-22 00:00:00 -0500"
+    } ,
+  
+    {
       "title"    : "My Steam Favorites (Ranked by Playtime)",
       "category" : "",
       "tags"     : "Gaming, Steam",
