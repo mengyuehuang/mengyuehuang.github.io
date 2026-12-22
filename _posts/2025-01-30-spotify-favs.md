@@ -103,7 +103,7 @@ So yes…
 
 If you want the full experience:
 
-[👉 *WHAT U BEEN WAITING 4*](https://open.spotify.com/playlist/37i9dQZEVXdfiGAC1ec8q4?si=2a91611e30c54885)
+[👉 *WHAT U BEEN WAITING 4*](https://open.spotify.com/playlist/3AJ0MXDY2fnpRw2j5UT7wo?si=28273a0928b24fd4)
 
 ---
 
